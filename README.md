@@ -26,7 +26,7 @@ https://lucix-retro.great-site.net
 
 ## 📂 GitHub repozitorij
 
-https://github.com/lucpuc244/lv1-web-filmovi
+https://github.com/lucpuc244/lv4-filmovi-web
 
 ---
 
