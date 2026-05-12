@@ -1,62 +1,60 @@
-🎬 LV4 Web Filmovi
+# 🎬 LV4 Web Filmovi
+
 Web aplikacija za pregled, ocjenjivanje i spremanje omiljenih filmova izrađena koristeći PHP, MySQL, HTML, CSS i JavaScript.
-Funkcionalnosti
 
+---
 
-registracija i prijava korisnika
+## ✨ Funkcionalnosti
 
+- 🔐 registracija i prijava korisnika  
+- 🎞️ pregled filmova iz baze  
+- ❤️ wishlist / omiljeni filmovi  
+- ⭐ ocjenjivanje filmova  
+- 🖼️ galerija postera  
+- 📊 grafovi i statistika  
+- 🛠️ administratorski panel  
+- 📼 VHS / retro dizajn  
+- 📱 responzivan dizajn  
 
-pregled filmova iz baze
+---
 
+## 🌐 Live stranica
 
-wishlist / omiljeni filmovi
-
-
-ocjenjivanje filmova
-
-
-galerija postera
-
-
-grafovi i statistika
-
-
-administratorski panel
-
-
-VHS / retro dizajn
-
-
-responzivan dizajn
-
-
-Stranica
 https://lucix-retro.great-site.net
-Repozitorij
+
+---
+
+## 📂 GitHub repozitorij
+
 https://github.com/lucpuc244/lv1-web-filmovi
-Tehnologije
 
+---
 
-PHP
+## 🧰 Tehnologije
 
+- PHP  
+- MySQL  
+- HTML5  
+- CSS3  
+- JavaScript  
+- phpMyAdmin  
+- InfinityFree hosting  
 
-MySQL
+---
 
+## 🚀 Deploy
 
-HTML
-
-
-CSS
-
-
-JavaScript
-
-
-phpMyAdmin
-
-
-InfinityFree hosting
-
-
-Deploy
 https://lucix-retro.great-site.net
+
+---
+
+## 👤 Demo korisnici
+
+### Admin
+- Email: `admin@lv4.test`
+- Lozinka: `admin123`
+
+### Korisnik
+- Email: `korisnik@lv4.test`
+- Lozinka: `korisnik123`
+
