@@ -1,23 +1,62 @@
-# 🎬 Movie site 
+🎬 LV4 Web Filmovi
+Web aplikacija za pregled, ocjenjivanje i spremanje omiljenih filmova izrađena koristeći PHP, MySQL, HTML, CSS i JavaScript.
+Funkcionalnosti
 
-Web stranica za prikaz 20 američkih filmova kroz tablicu, galeriju i grafikon.
 
-## Funkcionalnosti
-- tablica filmova  
-- klik na film → detalji (poster + opis)  
-- galerija postera  
-- CSS grafikon žanrova  
-- responzivan dizajn  
+registracija i prijava korisnika
 
-## Stranica
-https://lucpuc244.github.io/lv1-web-filmovi/
 
-## Repozitorij
+pregled filmova iz baze
+
+
+wishlist / omiljeni filmovi
+
+
+ocjenjivanje filmova
+
+
+galerija postera
+
+
+grafovi i statistika
+
+
+administratorski panel
+
+
+VHS / retro dizajn
+
+
+responzivan dizajn
+
+
+Stranica
+https://lucix-retro.great-site.net
+Repozitorij
 https://github.com/lucpuc244/lv1-web-filmovi
+Tehnologije
 
-## Tehnologije
-- HTML  
-- CSS  
 
-## Railway deploy
-https://lv1-web-filmovi-production.up.railway.app
+PHP
+
+
+MySQL
+
+
+HTML
+
+
+CSS
+
+
+JavaScript
+
+
+phpMyAdmin
+
+
+InfinityFree hosting
+
+
+Deploy
+https://lucix-retro.great-site.net
