@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><filter id="g"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="64" height="64" rx="10" fill="#05020a"/>
+<rect x="5" y="5" width="54" height="54" rx="7" fill="none" stroke="#ff2bd6" stroke-width="2" opacity=".9"/>
+<path d="M18 14h9v30h21v8H18z" fill="#00e5ff" filter="url(#g)"/>
+<path d="M16 12h9v30h21v8H16z" fill="#ff2bd6" opacity=".9"/>
+<text x="32" y="61" text-anchor="middle" font-family="monospace" font-size="8" fill="#39ff14">VHS</text>
+</svg>

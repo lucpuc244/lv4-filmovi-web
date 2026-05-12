@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerija</title>
+
+    <link rel="stylesheet" href="/style_slike.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="wrapper">
+        <h1>Galerija</h1>
+        <p>Posteri filmova</p>
+    </div>
+</header>
+
+<nav class="main-nav wrapper">
+    <a href="/index.php">Početna</a>
+    <a href="/grafikon.php">Grafikon</a>
+    <a href="/slike" class="active">Galerija</a>
+</nav>
+
+<main class="wrapper">
+    <section class="gallery">
+        <% images.forEach(image => { %>
+            <article class="poster-card">
+                <img src="<%= image.url %>" alt="Poster filma <%= image.title %>">
+                <h3><%= image.title %></h3>
+            </article>
+        <% }) %>
+    </section>
+</main>
+
+</body>
+</html>

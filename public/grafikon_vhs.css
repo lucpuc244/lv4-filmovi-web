@@ -1,0 +1,76 @@
+body{padding-bottom:40px}
+.main-nav a.active{
+    color:#05020a !important;
+    background:var(--vhs-pink) !important;
+    box-shadow:0 0 24px rgba(255,43,214,.75);
+}
+.graph-vhs-panel{margin-top:24px !important}
+.graph-grid{
+    display:grid;
+    grid-template-columns:minmax(280px,1.1fr) minmax(260px,.9fr);
+    gap:24px;
+    align-items:stretch;
+}
+.chart-card{
+    margin:0 !important;
+    min-height:100%;
+}
+.donut-box{
+    position:relative;
+    width:min(330px,80vw);
+    aspect-ratio:1;
+    margin:30px auto 16px;
+    display:grid;
+    place-items:center;
+}
+.donut-chart{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    background:conic-gradient(#ff2bd6 0 34%, #00e5ff 34% 52%, #ffd23f 52% 68%, #9b35ff 68% 82%, #00ff99 82% 94%, #ff315f 94% 100%);
+    box-shadow:0 0 24px rgba(255,43,214,.45), inset 0 0 28px rgba(0,0,0,.45);
+}
+.donut-chart::after{
+    content:"";
+    position:absolute;
+    inset:28%;
+    background:#07030d;
+    border-radius:50%;
+    box-shadow:inset 0 0 18px rgba(0,229,255,.25);
+}
+.donut-center{
+    position:absolute;
+    z-index:2;
+    display:grid;
+    text-align:center;
+    color:var(--vhs-text);
+}
+.donut-center strong{font-size:54px;color:var(--vhs-yellow);text-shadow:0 0 10px rgba(255,210,63,.6)}
+.donut-center span{color:var(--vhs-muted)}
+.hint{text-align:center;color:var(--vhs-muted);font-weight:700}
+.genre-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.genre-list li{
+    display:grid;
+    grid-template-columns:22px 1fr auto;
+    align-items:center;
+    gap:10px;
+    padding:10px 12px;
+    border:1px solid rgba(0,229,255,.22);
+    background:rgba(0,229,255,.05);
+    cursor:pointer;
+}
+.genre-list li:hover{border-color:var(--vhs-pink);box-shadow:0 0 14px rgba(255,43,214,.3)}
+.dot{width:13px;height:13px;border-radius:50%;display:inline-block;box-shadow:0 0 10px currentColor}
+.drama{color:#ff2bd6;background:#ff2bd6}.action{color:#00e5ff;background:#00e5ff}.crime{color:#ffd23f;background:#ffd23f}.adventure{color:#9b35ff;background:#9b35ff}.biography{color:#00ff99;background:#00ff99}.scifi{color:#2d6bff;background:#2d6bff}.comedy{color:#ff8c00;background:#ff8c00}.horror{color:#ff315f;background:#ff315f}
+.bars-card{margin-top:24px !important}
+.bar-chart{display:flex;align-items:end;gap:18px;min-height:260px;padding:24px 10px 8px;border:1px solid rgba(0,229,255,.18);overflow-x:auto}
+.bar-item{display:grid;align-items:end;justify-items:center;gap:10px;min-width:92px;cursor:pointer;color:var(--vhs-muted)}
+.bar{width:54px;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 18px currentColor;background:currentColor}
+.drama-bar{height:210px;color:#ff2bd6}.action-bar{height:118px;color:#00e5ff}.crime-bar{height:118px;color:#ffd23f}.adventure-bar{height:84px;color:#9b35ff}.biography-bar{height:72px;color:#00ff99}.scifi-bar{height:42px;color:#2d6bff}.comedy-bar{height:42px;color:#ff8c00}.horror-bar{height:28px;color:#ff315f}
+.genre-info{margin-top:24px !important}
+.hidden{display:none}
+@media(max-width:900px){.graph-grid{grid-template-columns:1fr}.bar-chart{min-height:220px}}
+.selected-genre{border-color:var(--vhs-yellow) !important;box-shadow:0 0 18px rgba(255,210,63,.45) !important}
+.genre-stats{display:flex;gap:18px;flex-wrap:wrap;margin:16px 0}.genre-stats div{border:1px solid rgba(0,229,255,.24);padding:12px 16px;background:rgba(0,229,255,.06)}.genre-stats strong{display:block;color:var(--vhs-yellow);font-size:28px}.example-list{display:grid;gap:8px}.primary-link{color:var(--vhs-cyan);font-weight:900;text-transform:uppercase}
+
+.graph-vhs-panel .muted{margin-bottom:18px}.bar-chart{min-height:260px}.genre-info.hidden{display:none}
